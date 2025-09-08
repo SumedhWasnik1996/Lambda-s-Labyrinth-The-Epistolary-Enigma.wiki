@@ -9,5 +9,4 @@ This guide is for contributors, modders, and maintainers who want to understand,
 
 - [Architecture](./Architecture)  
 - [Building from Source](./Building-from-Source)  
-- [Contribution Guide](./Contribution-Guide)  
-- [Coding Standards](./Coding-Standards)  
+
