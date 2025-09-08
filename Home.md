@@ -26,10 +26,10 @@ The manual covers:
 ---
 ## 📂 Comprehensive Developer Guide Contents
 - [Core Architectural Systems](architecture.md)
-- [Scene Implementations](scenes/study.md)
-  - [The Study](scenes/study.md)
-  - [Mentor's Lodgings](scenes/mentors_lodgings.md)
-  - [Sleeper Carriage](scenes/sleeper_carriage.md)
-  - [Grand Reading Room](scenes/grand_reading_room.md)
-  - [The Subterranean Vault](scenes/vault.md)
+- [Scene Implementations](scenes.md)
+  - [The Study](study.md)
+  - [Mentor's Lodgings](mentors_lodgings.md)
+  - [Sleeper Carriage](sleeper_carriage.md)
+  - [Grand Reading Room](grand_reading_room.md)
+  - [The Subterranean Vault](vault.md)
 - [General Design Principles](principles.md)
