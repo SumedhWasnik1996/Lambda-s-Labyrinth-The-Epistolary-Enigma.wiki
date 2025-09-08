@@ -1,13 +1,22 @@
-# 🕹 Gameplay Basics
+# 🚀 Getting Started
 
-## Exploration
-- Move Cam through environments like the **Study**, **Mentor’s Lodgings**, and **Vault of Records**.  
-- Interact with objects to uncover lore, puzzles, and story fragments.  
+## System Requirements
+- **OS:** Windows 10/11 (64-bit)  
+- **CPU:** Quad-core Intel/AMD, 3.0 GHz+  
+- **RAM:** 16 GB  
+- **GPU:** NVIDIA GTX 1060 / AMD RX 580 or better  
+- **Storage:** 20 GB  
+- **DirectX:** Version 12  
 
 ---
 
-## Lexicon Interface
-- The main puzzle mechanic.  
-- Drag, rearrange, and substitute abstract **lambda expressions**.  
-- Submit reductions to unlock secrets, advance the narrative, or transform the environment.  
+## Installation
+1. Download the release from the "Game Prototype: Package/Windows" page.  
+2. Run `Lambdays_Labyrinth.exe`.  
+3. The prototype game will be launched.  
 
+---
+
+## First Launch
+- Start the game.
+- Select the level. Read the description for the level and its objective.
