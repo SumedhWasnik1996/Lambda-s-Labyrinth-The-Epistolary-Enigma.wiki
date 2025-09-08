@@ -12,4 +12,4 @@ This guide will help you install, play, and master the game.
 - [Controls](./Controls)  
 - [Gameplay Basics](./Gameplay-Basics)  
 - [Walkthrough](./Walkthrough)  
-- [Tips & Tricks](./Tips-and-Tricks)  
+
