@@ -23,7 +23,6 @@ The manual covers:
 - Step-by-step scene implementations  
 - General game design principles  
 
----
 ## 📂 Comprehensive Developer Guide Contents
 - [Core Architectural Systems](architecture.md)
 - [Scene Implementations](scenes.md)
