@@ -16,3 +16,12 @@
 2. Open LambdasLabyrinth.uproject in Unreal Engine.
 3. Click Build in UE Editor (or build in Visual Studio).
 4. Press Play to launch in-editor.
+
+---
+## Troubleshooting
+
+Missing plugins: Check Plugins/ folder or install via UE Marketplace.
+
+Slow compile times: Enable Unity Build in project settings.
+
+Git LFS errors: Run git lfs install and retry git lfs pull.
