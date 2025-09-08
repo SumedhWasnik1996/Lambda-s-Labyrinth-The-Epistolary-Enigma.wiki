@@ -13,3 +13,23 @@ This guide will help you install, play, and master the game.
 - [Gameplay Basics](./Gameplay-Basics)  
 - [Walkthrough](./Walkthrough)  
 
+## 📂 Comprehensive Developer Manual
+
+This site provides an exhaustive technical guide for the development of *Lambda's Labyrinth*, a narrative-driven puzzle-adventure game built on **Unreal Engine 5.5.4**.  
+
+The manual covers:  
+- Core architectural systems  
+- Step-by-step scene implementations  
+- General game design principles  
+
+---
+
+## 📚 Contents
+- [Core Architectural Systems](architecture.md)
+- [Scene Implementations](scenes/study.md)
+  - [The Study](scenes/study.md)
+  - [Mentor's Lodgings](scenes/mentors_lodgings.md)
+  - [Sleeper Carriage](scenes/sleeper_carriage.md)
+  - [Grand Reading Room](scenes/grand_reading_room.md)
+  - [The Subterranean Vault](scenes/vault.md)
+- [General Design Principles](principles.md)
