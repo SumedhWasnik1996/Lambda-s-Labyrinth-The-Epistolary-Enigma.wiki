@@ -1,12 +1,12 @@
 # 🧩 **Lambda’s Labyrinth: The Epistolary Enigma**
+---
 
-Welcome to **Lambda’s Labyrinth: The Epistolary Enigma**, a narrative-driven puzzle-adventure where logic, language, and mystery intertwine. You play as **Cam Arlen**, a philologist and cryptographer who discovers a hidden layer of reality governed by **Lambda Calculus** and **Combinatory Logic**.  
-
-This guide will help you install, play, and master the game.  
-
+ Welcome to Lambda’s Labyrinth: The Epistolary Enigma, a narrative-driven puzzle-adventure where logic, language, and mystery intertwine. You play as Cam Arlen, a philologist and cryptographer who discovers a hidden layer of reality governed by Lambda Calculus.  
 ---
 # 🎮 User Manual Guide
-## 📂 Player Guide Subpages
+This guide will help you install, play, and master the game.  
+
+## 📂 Player Guide Contents
 
 - [**Getting Started**](./Getting-Started)  
 - [**Controls**](./Controls)  
@@ -15,8 +15,7 @@ This guide will help you install, play, and master the game.
 
 ---
 # 🛠️ Developer Manual Guide
-
-This site provides an exhaustive technical guide for the development of *Lambda's Labyrinth*, a narrative-driven puzzle-adventure game built on **Unreal Engine 5.5.4**.  
+This site provides an exhaustive technical guide for the development of *Lambda's Labyrinth*, a narrative-driven puzzle-adventure game built on **Unreal  Engine 5.5.4**.  
 
 The manual covers:  
 - Core architectural systems  
@@ -24,6 +23,8 @@ The manual covers:
 - General game design principles  
 
 ## 📂 Comprehensive Developer Guide Contents
+
+- [Build From Core](build_from_core.md)
 - [Core Architectural Systems](architecture.md)
 - [Scene Implementations](scenes.md)
   - [The Study](study.md)
